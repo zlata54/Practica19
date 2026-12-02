@@ -1,7 +1,16 @@
 <resources>
-    <string name="app_name">Практика 19</string>
+    <string name="app_name">Практика 17 — Пользователи</string>
     <string name="save">Сохранить</string>
     <string name="nameHint">Имя</string>
     <string name="stateHint">Статус</string>
     <string name="ageHint">Возраст</string>
+    <string name="signIn">Вход</string>
+    <string name="signUp">Регистрация</string>
+    <string name="loginHint">Логин</string>
+    <string name="passwordHint">Пароль</string>
+    <string name="goSignIn">Войти</string>
+    <string name="goSignUp">Зарегистрироваться</string>
+    <string name="NullParametersMessage">Не все поля заполнены!</string>
+    <string name="WrongLoginMessage">Неверный логин или пароль</string>
+    <string name="UserExistMessage">Пользователь существует</string>
 </resources>

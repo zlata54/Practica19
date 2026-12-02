@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="20dp" android:background="#F4F6FA">
+    <TabHost android:id="@+id/tabHost" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+            <TabWidget android:id="@android:id/tabs" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <FrameLayout android:id="@android:id/tabcontent" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:id="@+id/tabSignIn" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="18dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Вход в приложение" android:textSize="24sp" android:textStyle="bold" android:gravity="center" android:padding="18dp" />
+                    <EditText android:id="@+id/LoginTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:hint="@string/loginHint" />
+                    <EditText android:id="@+id/PasswordTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:hint="@string/passwordHint" />
+                    <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="22dp" android:text="@string/goSignIn" android:onClick="SignIn" />
+                </LinearLayout>
+                <ScrollView android:id="@+id/tabSignUp" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Создание аккаунта" android:textSize="24sp" android:textStyle="bold" android:gravity="center" android:padding="18dp" />
+                        <EditText android:id="@+id/NewLoginTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:hint="@string/loginHint" />
+                        <EditText android:id="@+id/NewPasswordTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:hint="@string/passwordHint" />
+                        <EditText android:id="@+id/NewNameTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="textPersonName" android:hint="@string/nameHint" />
+                        <EditText android:id="@+id/NewAgeTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="number" android:hint="@string/ageHint" />
+                        <EditText android:id="@+id/NewStateTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:hint="@string/stateHint" />
+                        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="22dp" android:text="@string/goSignUp" android:onClick="SignUp" />
+                    </LinearLayout>
+                </ScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </TabHost>
+</FrameLayout>

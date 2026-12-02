@@ -31,6 +31,14 @@ public class MainActivity extends AppCompatActivity {
         instance = this;
 
         new UserStaticInfo();
+        String signedName = getIntent().getStringExtra(UserStaticInfo.NAME);
+        if (signedName != null) {
+            boolean exists = false;
+            for (User user : UserStaticInfo.users) if (user.getName().equals(signedName)) exists = true;
+            if (!exists) UserStaticInfo.users.add(0, new User(signedName,
+                    getIntent().getStringExtra(UserStaticInfo.STATE),
+                    getIntent().getIntExtra(UserStaticInfo.AGE, 0), 1));
+        }
         Init();
         UserVisibility(false);
     }
