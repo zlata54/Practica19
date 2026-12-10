@@ -14,18 +14,13 @@ public class UserStaticInfo {
     public static final String STATE = "state";
     public static final String LOGIN = "login";
     public static final String APP_PREFERENCES = "mysettings";
+    public static final String CHATS = "Chats";
+    public static final String PARTICIPANTS = "participants";
+    public static final String MESSAGES = "messages";
+    public static final String LAST_READ_TIMESTAMP = "lastReadTimestamp";
+    public static final String SENDER_ID = "senderId";
+    public static final String MESSAGE_TEXT = "text";
+    public static final String TIMESTAMP = "timestamp";
     public static String profileId;
     public static final List<User> users = new ArrayList<>();
-
-    public UserStaticInfo() {
-        if (users.isEmpty()) AddUsersInList();
-    }
-
-    private void AddUsersInList() {
-        users.add(new User("Алексей", "Готов к работе", 22, 1));
-        users.add(new User("Екатерина", "Отвечу позже", 24, 2));
-        users.add(new User("Дмитрий", "В командировке", 31, 0));
-        users.add(new User("Ольга", "Онлайн", 19, 1));
-        users.add(new User("Сергей", "Не беспокоить", 45, 2));
-    }
 }
